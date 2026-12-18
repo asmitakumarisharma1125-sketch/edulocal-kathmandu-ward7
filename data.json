@@ -1,0 +1,139 @@
+
+
+    [
+    {
+        "id": 1,
+        "name": "Lyceum Model School",
+        "category": "Private",
+        "level": "Basic",
+        "students": 600,
+        "fee": 15000,
+        "facilities": "Library, Playground"
+    },
+    {
+        "id": 2,
+        "name": "Pashupati School",
+        "category": "Government",
+        "level": "Basic and Secondary",
+        "students": 1000,
+        "fee": 5000,
+        "facilities": "Computer Lab, Library"
+    },
+    {
+        "id": 1797583754586,
+        "name": "Advanced public school",
+        "category": "Government",
+        "level": "secondary",
+        "students": 2000,
+        "fee": 15000,
+        "facilities": "library, computer lab"
+    },
+    {
+        "id": 1797584171734,
+        "name": "Nepal Vidhya Sadan",
+        "category": "Private",
+        "level": "Middle School, Primary school and secondary school",
+        "students": 261,
+        "fee": 6000,
+        "facilities": "Public bus, Computer lab"
+    },
+    {
+        "id": 1797584265333,
+        "name": "HEMS School",
+        "category": "Private",
+        "level": "Primary and Secondary",
+        "students": 382,
+        "fee": 5000,
+        "facilities": "Labs and Good drinking water"
+    },
+    {
+        "id": 1797584342310,
+        "name": "Mount View EBS",
+        "category": "Private",
+        "level": "Secondary",
+        "students": 305,
+        "fee": 5500,
+        "facilities": "Labs"
+    },
+    {
+        "id": 1797584496005,
+        "name": "Manaslu World School",
+        "category": "Private",
+        "level": "secondary,high",
+        "students": 421,
+        "fee": 4000,
+        "facilities": "Sports,cafeteria"
+    },
+    {
+        "id": 1797584581148,
+        "name": "Gyan Jyoti Mahila Vidyalaya",
+        "category": "Government",
+        "level": "Secondary only",
+        "students": 336,
+        "fee": 3500,
+        "facilities": "Womens education support, flexible learning placement"
+    },
+    {
+        "id": 1797584665258,
+        "name": "Mitra Basic School",
+        "category": "Government",
+        "level": "Secondary only",
+        "students": 170,
+        "fee": 3500,
+        "facilities": "Day School education, Basic classrooms"
+    },
+    {
+        "id": 1797584778727,
+        "name": "Texas International School",
+        "category": "Private",
+        "level": "primary, Secondary and high level",
+        "students": 1970,
+        "fee": 6500,
+        "facilities": "Hostel,transportation,equipped labs"
+    },
+    {
+        "id": 1797584859214,
+        "name": "Elixir Academy",
+        "category": "Private",
+        "level": "Primary and Secondary",
+        "students": 922,
+        "fee": 5500,
+        "facilities": "English medium education, academic support"
+    },
+    {
+        "id": 1797584935765,
+        "name": "Mitra Basic School",
+        "category": "Government",
+        "level": "Ecd- Grade 8",
+        "students": 170,
+        "fee": 3000,
+        "facilities": "Day school education, basic classrooms"
+    },
+    {
+        "id": 1797585001643,
+        "name": "Clinton school",
+        "category": "Private",
+        "level": "primary and secondary",
+        "students": 1387,
+        "fee": 6000,
+        "facilities": "Sports,art and clubs"
+    },
+    {
+        "id": 1797585071348,
+        "name": "Heritage High Academy",
+        "category": "Private",
+        "level": "secondary",
+        "students": 142,
+        "fee": 4500,
+        "facilities": "Academic and life skills education"
+    },
+    {
+        "id": 1797585147015,
+        "name": "Gyandeep Siksha sadan",
+        "category": "Private",
+        "level": "secondary",
+        "students": 203,
+        "fee": 3300,
+        "facilities": "Science lab, Cafeteria"
+    }
+]
